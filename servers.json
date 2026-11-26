@@ -2,11 +2,11 @@
     {
       "color": "ff368418",
       "maxonline": 1000,
-      "name": "HAVA MOBILE #1",
+      "name": "Matreshka Platinum #1",
       "online": 1000,
       "recommend": true,
       "edgar_host": "188.127.241.74",
-      "edgar_port": 4746,
+      "edgar_port": 1711,
       "id": 1
     },
    {
@@ -16,7 +16,7 @@
       "online": 841,
       "recommend": true,
       "edgar_host": "188.127.241.74",
-      "edgar_port": 4746,
+      "edgar_port": 4,
       "id": 2
     },
     {
@@ -26,7 +26,7 @@
       "online": 936,
       "recommend": false,
       "edgar_host": "188.127.241.74",
-      "edgar_port": 4746,
+      "edgar_port": 1711,
       "id": 3
     }
 ]
